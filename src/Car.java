@@ -32,7 +32,7 @@ public class Car {
      * @param make  Marca del coche
      * @param model Modelo del coche
      * @param year  Año de fabricación
-     * @param price Precio del coche
+     * @param price Precio del coche en dólares
      */
 
     public Car(String make, String model, int year, double price) {
